@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "AI Phishing Shield",
+  "version": "1.0",
+  "description": "Uses machine learning to analyze the current tab for phishing indicators.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
